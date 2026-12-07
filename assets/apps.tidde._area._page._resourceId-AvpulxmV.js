@@ -1,0 +1,1 @@
+import{t as e}from"./TiddeRouteError-D_cj0hzz.js";var t=e;export{t as errorComponent};
